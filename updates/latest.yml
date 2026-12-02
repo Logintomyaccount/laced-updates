@@ -1,11 +1,18 @@
-version: 1.0.5
+version: 1.1.0
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: 7XIqwst/SphrfT/ZpMKjRVOrdtReaYkY7Mz8kc9wfcat13G7AFqGnw/81zKpsW0Qad37wcCCO9fixtVTxGLcjw==
-    size: 77117813
+    sha512: 7OSW1acut8aTOC5/zavqI6y9gLleeHj/YEqKdNQzgZWphfxm4A0oQllnG+8vZU1zYSREAj/4K+hQKvqWE9MR0A==
+    size: 77168709
 path: Laced-Optimizer-Setup.exe
-sha512: 7XIqwst/SphrfT/ZpMKjRVOrdtReaYkY7Mz8kc9wfcat13G7AFqGnw/81zKpsW0Qad37wcCCO9fixtVTxGLcjw==
-releaseDate: '2026-12-02T07:35:24.702Z'
+sha512: 7OSW1acut8aTOC5/zavqI6y9gLleeHj/YEqKdNQzgZWphfxm4A0oQllnG+8vZU1zYSREAj/4K+hQKvqWE9MR0A==
+releaseDate: '2026-12-02T10:04:14.673Z'
 releaseNotes: |
-  Smoother look
-  • Rounder, softer corners across the whole app: panels, buttons, game covers, popups and the sign-in window
+  Laced 1.1 is the biggest update yet.
+  
+  - New dashboard: live CPU and memory graphs, your Laced Score, best ping, suggestions, recent activity and lifetime stats.
+  - Monitor: live CPU, graphics, memory, network and drive graphs, per-core load and the apps using the most.
+  - Game Boost: closes the background apps you pick and switches to maximum power while you play. Can turn on by itself when a game starts.
+  - Benchmark: a 15-second test that gives your PC a Laced Score, with before-and-after comparison and history.
+  - Ping test: finds your fastest game server region and checks your router, internet and jitter.
+  - Profiles: one-click tweak sets (Competitive, Balanced, Privacy first, Laptop friendly) and your own saved setups.
+  - Games page with filters, a tidier sidebar with a collapsible Tweaks group, and smoother animations throughout.
