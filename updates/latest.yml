@@ -1,12 +1,12 @@
-version: 1.0.3
+version: 1.0.4
 files:
-  - url: Laced-Optimizer-Setup-1.0.3.exe
-    sha512: XP1cIrQQfuqQ3CeVRxbGkkDsx8WFRNsijpLV2on6w4k8CTcoddJLNuZ2NN2DFBYxmOGwjGWK6Q/ECu5PQI9bag==
-    size: 77129223
-path: Laced-Optimizer-Setup-1.0.3.exe
-sha512: XP1cIrQQfuqQ3CeVRxbGkkDsx8WFRNsijpLV2on6w4k8CTcoddJLNuZ2NN2DFBYxmOGwjGWK6Q/ECu5PQI9bag==
-releaseDate: '2026-12-02T07:22:50.231Z'
+  - url: Laced-Optimizer-Setup.exe
+    sha512: yAhsE/Zpa6xW+GZObfD3IuGcYguRBrNiYYNfGtKzV9khhb/xToqCm0Cfnp+NP2/P3iCWIScWFmO9gsekuJt44w==
+    size: 77123672
+path: Laced-Optimizer-Setup.exe
+sha512: yAhsE/Zpa6xW+GZObfD3IuGcYguRBrNiYYNfGtKzV9khhb/xToqCm0Cfnp+NP2/P3iCWIScWFmO9gsekuJt44w==
+releaseDate: '2026-12-02T07:30:10.262Z'
 releaseNotes: |
-  Update test
-  • If you're reading this, auto-updates are working
-  • Small stability fixes
+  Updates fixed
+  • "Restart to update" now installs and reopens Laced by itself
+  • You'll see a progress window while the update installs
