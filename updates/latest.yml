@@ -1,12 +1,11 @@
-version: 1.0.4
+version: 1.0.5
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: yAhsE/Zpa6xW+GZObfD3IuGcYguRBrNiYYNfGtKzV9khhb/xToqCm0Cfnp+NP2/P3iCWIScWFmO9gsekuJt44w==
-    size: 77123672
+    sha512: 7XIqwst/SphrfT/ZpMKjRVOrdtReaYkY7Mz8kc9wfcat13G7AFqGnw/81zKpsW0Qad37wcCCO9fixtVTxGLcjw==
+    size: 77117813
 path: Laced-Optimizer-Setup.exe
-sha512: yAhsE/Zpa6xW+GZObfD3IuGcYguRBrNiYYNfGtKzV9khhb/xToqCm0Cfnp+NP2/P3iCWIScWFmO9gsekuJt44w==
-releaseDate: '2026-12-02T07:30:10.262Z'
+sha512: 7XIqwst/SphrfT/ZpMKjRVOrdtReaYkY7Mz8kc9wfcat13G7AFqGnw/81zKpsW0Qad37wcCCO9fixtVTxGLcjw==
+releaseDate: '2026-12-02T07:35:24.702Z'
 releaseNotes: |
-  Updates fixed
-  • "Restart to update" now installs and reopens Laced by itself
-  • You'll see a progress window while the update installs
+  Smoother look
+  • Rounder, softer corners across the whole app: panels, buttons, game covers, popups and the sign-in window
