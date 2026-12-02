@@ -1,14 +1,12 @@
-version: 1.0.0
+version: 1.0.1
 files:
-  - url: Laced-Optimizer-Setup-1.0.0.exe
-    sha512: g+z07hSZrF5XMzvTcwq/MXlNxAHdaCLWrZ6aoZddeXrBtZhsy/46I3hl6yJ3gP3O90if99SvZp+ndvl2+Nqtjw==
-    size: 77434257
-path: Laced-Optimizer-Setup-1.0.0.exe
-sha512: g+z07hSZrF5XMzvTcwq/MXlNxAHdaCLWrZ6aoZddeXrBtZhsy/46I3hl6yJ3gP3O90if99SvZp+ndvl2+Nqtjw==
-releaseDate: '2026-12-02T07:02:28.330Z'
+  - url: Laced-Optimizer-Setup-1.0.1.exe
+    sha512: Kju4EY6ZfQ0ZUZgvb+aOjNG3lRV9LUA29T2BKHPuLms4K5Os2EtGFTsSjblsQyYOxUTA9jqy8+DkGSpIy0pxmg==
+    size: 77453766
+path: Laced-Optimizer-Setup-1.0.1.exe
+sha512: Kju4EY6ZfQ0ZUZgvb+aOjNG3lRV9LUA29T2BKHPuLms4K5Os2EtGFTsSjblsQyYOxUTA9jqy8+DkGSpIy0pxmg==
+releaseDate: '2026-12-02T07:11:45.204Z'
 releaseNotes: |
-  First release of Laced Optimizer.
-  • One-click Apply all, with a restore point first
-  • 97 tweaks across 9 categories, each with a hover explanation
-  • Per-game tuning for the games on your PC
-  • Cleanup and Startup apps tools
+  New sign-in window
+  • Signing in now happens in a compact window that smoothly grows into the full app
+  • Smoother animations on the login screen and when switching between Log in and Create account
