@@ -1,12 +1,12 @@
-version: 1.0.1
+version: 1.0.3
 files:
-  - url: Laced-Optimizer-Setup-1.0.1.exe
-    sha512: Kju4EY6ZfQ0ZUZgvb+aOjNG3lRV9LUA29T2BKHPuLms4K5Os2EtGFTsSjblsQyYOxUTA9jqy8+DkGSpIy0pxmg==
-    size: 77453766
-path: Laced-Optimizer-Setup-1.0.1.exe
-sha512: Kju4EY6ZfQ0ZUZgvb+aOjNG3lRV9LUA29T2BKHPuLms4K5Os2EtGFTsSjblsQyYOxUTA9jqy8+DkGSpIy0pxmg==
-releaseDate: '2026-12-02T07:11:45.204Z'
+  - url: Laced-Optimizer-Setup-1.0.3.exe
+    sha512: XP1cIrQQfuqQ3CeVRxbGkkDsx8WFRNsijpLV2on6w4k8CTcoddJLNuZ2NN2DFBYxmOGwjGWK6Q/ECu5PQI9bag==
+    size: 77129223
+path: Laced-Optimizer-Setup-1.0.3.exe
+sha512: XP1cIrQQfuqQ3CeVRxbGkkDsx8WFRNsijpLV2on6w4k8CTcoddJLNuZ2NN2DFBYxmOGwjGWK6Q/ECu5PQI9bag==
+releaseDate: '2026-12-02T07:22:50.231Z'
 releaseNotes: |
-  New sign-in window
-  • Signing in now happens in a compact window that smoothly grows into the full app
-  • Smoother animations on the login screen and when switching between Log in and Create account
+  Update test
+  • If you're reading this, auto-updates are working
+  • Small stability fixes
