@@ -1,0 +1,14 @@
+version: 1.0.0
+files:
+  - url: Laced-Optimizer-Setup-1.0.0.exe
+    sha512: g+z07hSZrF5XMzvTcwq/MXlNxAHdaCLWrZ6aoZddeXrBtZhsy/46I3hl6yJ3gP3O90if99SvZp+ndvl2+Nqtjw==
+    size: 77434257
+path: Laced-Optimizer-Setup-1.0.0.exe
+sha512: g+z07hSZrF5XMzvTcwq/MXlNxAHdaCLWrZ6aoZddeXrBtZhsy/46I3hl6yJ3gP3O90if99SvZp+ndvl2+Nqtjw==
+releaseDate: '2026-12-02T07:02:28.330Z'
+releaseNotes: |
+  First release of Laced Optimizer.
+  • One-click Apply all, with a restore point first
+  • 97 tweaks across 9 categories, each with a hover explanation
+  • Per-game tuning for the games on your PC
+  • Cleanup and Startup apps tools
