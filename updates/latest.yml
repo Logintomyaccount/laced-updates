@@ -1,13 +1,26 @@
-version: 1.2.3
+version: 1.3.0
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: DdzAv8rDIbnBtat8WlYx8tmOltRjxji50equ9dVS4L5H74vVANMyGOL7Wf7pe8QNuaLvHHPLSjmSS+DVhGn0GQ==
-    size: 77164228
+    sha512: pQz6GFb/+LAxP8X4O9ZznkG9k1ejL/6pR2lS49WfuE8ZU7b67c1j/4WGKUoaJFqfJoWxgyJQeiIhUIXsb05EAQ==
+    size: 77168788
 path: Laced-Optimizer-Setup.exe
-sha512: DdzAv8rDIbnBtat8WlYx8tmOltRjxji50equ9dVS4L5H74vVANMyGOL7Wf7pe8QNuaLvHHPLSjmSS+DVhGn0GQ==
-releaseDate: '2026-12-03T07:51:52.615Z'
+sha512: pQz6GFb/+LAxP8X4O9ZznkG9k1ejL/6pR2lS49WfuE8ZU7b67c1j/4WGKUoaJFqfJoWxgyJQeiIhUIXsb05EAQ==
+releaseDate: '2026-12-03T09:09:21.830Z'
 releaseNotes: |
-  Laced 1.2.3 shows what's actually limiting your FPS in Project Retrac, and adds the fix.
+  Laced 1.3 is a big one: potato graphics for more games, a much bigger tweak library, a disk-space finder, and under-the-hood security.
   
-  - New "Your last matches" panel on Potato graphics: average FPS and CPU frame times read straight from Retrac's own end-of-match stats, so you can see what's holding you back and whether a change helped.
-  - New DirectX 11 / DirectX 12 switch. DirectX 12 spreads the work of preparing each frame across your CPU cores, which is the main fix when the CPU render thread is the limit. Undo puts your old choice back.
+  Potato graphics
+  - Now a clean game-picker: switch between games along the top, settings below.
+  - New games: Roblox (via its allowed graphics flags, works with Fishstrap/Bloxstrap), Minecraft Java (Microsoft/Xbox version left alone), Terraria, and Assetto Corsa (with true flat textures via its own setting).
+  - Project Retrac's page keeps the live match-stats panel and DirectX 11/12 switch.
+  - Every game saves your original settings first, so Undo puts them back exactly.
+  
+  Tweaks
+  - 48 new tweaks across Privacy, Look & feel, System, Network and Services, each with a plain explanation and full undo.
+  - Minecraft, Xbox and the Microsoft Store stay protected, as always.
+  
+  Cleanup
+  - New "Biggest files" finder: shows the largest files in your Downloads, Desktop and media folders so you can clear space. Laced never deletes them for you.
+  
+  Security
+  - The app's code is now minified in the shipped build, and the window is locked down so it can't be navigated away from its own files. Your license check already runs server-side with a signed, PC-locked session.

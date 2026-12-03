@@ -2,4 +2,4 @@
 
 Update files for Laced Optimizer. The app reads `updates/latest.yml` to find new versions.
 
-[Download Laced Optimizer 1.2.3](https://raw.githubusercontent.com/Logintomyaccount/laced-updates/main/updates/Laced-Optimizer-Setup.exe)
+[Download Laced Optimizer 1.3.0](https://raw.githubusercontent.com/Logintomyaccount/laced-updates/main/updates/Laced-Optimizer-Setup.exe)
