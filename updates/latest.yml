@@ -1,12 +1,15 @@
-version: 1.2.1
+version: 1.2.2
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: +QXip2pscrIEr5+c3q9w/oO8TDtIsidWr6JYwOvBw2MWp7Cg30f3tp+pMTdWye9oi8AHZsec1Np4oIyM25DHPw==
-    size: 77139915
+    sha512: wOye4Htr/uqwws9Ua4pPulFvKZknjB5MhQbCocpcs7ohOhvKWVKvJmY9kweCYi9K1MO1CIyuxpn14Bps6OrDWA==
+    size: 77149565
 path: Laced-Optimizer-Setup.exe
-sha512: +QXip2pscrIEr5+c3q9w/oO8TDtIsidWr6JYwOvBw2MWp7Cg30f3tp+pMTdWye9oi8AHZsec1Np4oIyM25DHPw==
-releaseDate: '2026-12-03T06:27:15.041Z'
+sha512: wOye4Htr/uqwws9Ua4pPulFvKZknjB5MhQbCocpcs7ohOhvKWVKvJmY9kweCYi9K1MO1CIyuxpn14Bps6OrDWA==
+releaseDate: '2026-12-03T06:43:44.719Z'
 releaseNotes: |
-  Laced 1.2.1 fixes Potato graphics in Project Retrac.
+  Laced 1.2.2 rebuilds Potato graphics for Project Retrac around what the game actually reads.
   
-  - Potato graphics now actually takes effect. Retrac only reads one section of its settings file, and 1.2.0 wrote to a different one. If you already applied it, Laced moves your settings over automatically.
+  - Fortnite builds since 2017 ignore Engine.ini, so the old effects and texture switches did nothing. They're gone, and Laced removes the lines it left behind.
+  - Potato graphics now changes the settings Retrac really uses: every quality level at its floor, view distance Near, grass, motion blur and VSync off, 3D resolution and a frame cap.
+  - On AMD cards, the page explains why flat textures aren't possible and lists the AMD Software settings that help instead, with a button to open it.
+  - Undo puts back the exact settings you had before Laced, including your frame cap.
