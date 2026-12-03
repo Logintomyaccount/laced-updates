@@ -1,14 +1,12 @@
-version: 1.2.0
+version: 1.2.1
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: A1us+q282iTTTXRw8STLacwXVCDsXdLO82Z3TzL/GxsD6h3q7FEEIPoTkKrfmcw3tFF6VEgdV70UjQXt+Z42jw==
-    size: 77171738
+    sha512: +QXip2pscrIEr5+c3q9w/oO8TDtIsidWr6JYwOvBw2MWp7Cg30f3tp+pMTdWye9oi8AHZsec1Np4oIyM25DHPw==
+    size: 77139915
 path: Laced-Optimizer-Setup.exe
-sha512: A1us+q282iTTTXRw8STLacwXVCDsXdLO82Z3TzL/GxsD6h3q7FEEIPoTkKrfmcw3tFF6VEgdV70UjQXt+Z42jw==
-releaseDate: '2026-12-03T06:16:05.780Z'
+sha512: +QXip2pscrIEr5+c3q9w/oO8TDtIsidWr6JYwOvBw2MWp7Cg30f3tp+pMTdWye9oi8AHZsec1Np4oIyM25DHPw==
+releaseDate: '2026-12-03T06:27:15.041Z'
 releaseNotes: |
-  Laced 1.2: less input delay and potato graphics.
+  Laced 1.2.1 fixes Potato graphics in Project Retrac.
   
-  - New Input delay tab: 0.5 ms timer resolution, smaller mouse and keyboard input buffers, game GPU and thread priority, foreground priority, system responsiveness, network throttling, processor state and core parking, all in one place.
-  - New Potato graphics for Project Retrac: strip effects, flat textures, low-detail models, a frame cap and render resolution. Undo puts back your exact settings.
-  - Potato graphics is only offered for games where editing their files is allowed. Anticheat games like Fortnite and Valorant are left alone.
+  - Potato graphics now actually takes effect. Retrac only reads one section of its settings file, and 1.2.0 wrote to a different one. If you already applied it, Laced moves your settings over automatically.
