@@ -1,15 +1,13 @@
-version: 1.2.2
+version: 1.2.3
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: wOye4Htr/uqwws9Ua4pPulFvKZknjB5MhQbCocpcs7ohOhvKWVKvJmY9kweCYi9K1MO1CIyuxpn14Bps6OrDWA==
-    size: 77149565
+    sha512: DdzAv8rDIbnBtat8WlYx8tmOltRjxji50equ9dVS4L5H74vVANMyGOL7Wf7pe8QNuaLvHHPLSjmSS+DVhGn0GQ==
+    size: 77164228
 path: Laced-Optimizer-Setup.exe
-sha512: wOye4Htr/uqwws9Ua4pPulFvKZknjB5MhQbCocpcs7ohOhvKWVKvJmY9kweCYi9K1MO1CIyuxpn14Bps6OrDWA==
-releaseDate: '2026-12-03T06:43:44.719Z'
+sha512: DdzAv8rDIbnBtat8WlYx8tmOltRjxji50equ9dVS4L5H74vVANMyGOL7Wf7pe8QNuaLvHHPLSjmSS+DVhGn0GQ==
+releaseDate: '2026-12-03T07:51:52.615Z'
 releaseNotes: |
-  Laced 1.2.2 rebuilds Potato graphics for Project Retrac around what the game actually reads.
+  Laced 1.2.3 shows what's actually limiting your FPS in Project Retrac, and adds the fix.
   
-  - Fortnite builds since 2017 ignore Engine.ini, so the old effects and texture switches did nothing. They're gone, and Laced removes the lines it left behind.
-  - Potato graphics now changes the settings Retrac really uses: every quality level at its floor, view distance Near, grass, motion blur and VSync off, 3D resolution and a frame cap.
-  - On AMD cards, the page explains why flat textures aren't possible and lists the AMD Software settings that help instead, with a button to open it.
-  - Undo puts back the exact settings you had before Laced, including your frame cap.
+  - New "Your last matches" panel on Potato graphics: average FPS and CPU frame times read straight from Retrac's own end-of-match stats, so you can see what's holding you back and whether a change helped.
+  - New DirectX 11 / DirectX 12 switch. DirectX 12 spreads the work of preparing each frame across your CPU cores, which is the main fix when the CPU render thread is the limit. Undo puts your old choice back.
