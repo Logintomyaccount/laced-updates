@@ -1,26 +1,22 @@
-version: 1.3.0
+version: 1.4.0
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: pQz6GFb/+LAxP8X4O9ZznkG9k1ejL/6pR2lS49WfuE8ZU7b67c1j/4WGKUoaJFqfJoWxgyJQeiIhUIXsb05EAQ==
-    size: 77168788
+    sha512: /tu5WxLi4v4PZLPC/9IoR7wvnxiJ9Jue3av2Tf3187EiX/9ATxvviX/z8nyCU0d6zSnbQlTzzuNr/rIth5DH1A==
+    size: 78490624
 path: Laced-Optimizer-Setup.exe
-sha512: pQz6GFb/+LAxP8X4O9ZznkG9k1ejL/6pR2lS49WfuE8ZU7b67c1j/4WGKUoaJFqfJoWxgyJQeiIhUIXsb05EAQ==
-releaseDate: '2026-12-03T09:09:21.830Z'
+sha512: /tu5WxLi4v4PZLPC/9IoR7wvnxiJ9Jue3av2Tf3187EiX/9ATxvviX/z8nyCU0d6zSnbQlTzzuNr/rIth5DH1A==
+releaseDate: '2026-12-04T07:55:12.745Z'
 releaseNotes: |
-  Laced 1.3 is a big one: potato graphics for more games, a much bigger tweak library, a disk-space finder, and under-the-hood security.
+  Laced 1.4: flat textures on AMD, and a cleaner Potato graphics tab.
   
-  Potato graphics
-  - Now a clean game-picker: switch between games along the top, settings below.
-  - New games: Roblox (via its allowed graphics flags, works with Fishstrap/Bloxstrap), Minecraft Java (Microsoft/Xbox version left alone), Terraria, and Assetto Corsa (with true flat textures via its own setting).
-  - Project Retrac's page keeps the live match-stats panel and DirectX 11/12 switch.
-  - Every game saves your original settings first, so Undo puts them back exactly.
+  Flat textures on any graphics card (Project Retrac)
+  - The big one. Retrac can now run through DXVK, a translation layer that flattens textures on AMD and Intel cards, not just NVIDIA. It can also lighten the CPU load that limits your FPS on Retrac.
+  - Turn it on in Potato graphics > Project Retrac > Flat textures, pick a blur strength, launch Retrac. Fully reversible; if Retrac won't start, flip it off.
+  - Experimental, and only for games without anticheat. Never use it on real Fortnite or Valorant.
   
-  Tweaks
-  - 48 new tweaks across Privacy, Look & feel, System, Network and Services, each with a plain explanation and full undo.
-  - Minecraft, Xbox and the Microsoft Store stay protected, as always.
+  Redesigned Potato graphics tab
+  - Game tabs across the top like the main menu: click a game, flip one "Potato mode" switch, done.
+  - A "Fine-tune" panel underneath for setting each option yourself.
+  - Cleaner, more professional look throughout.
   
-  Cleanup
-  - New "Biggest files" finder: shows the largest files in your Downloads, Desktop and media folders so you can clear space. Laced never deletes them for you.
-  
-  Security
-  - The app's code is now minified in the shipped build, and the window is locked down so it can't be navigated away from its own files. Your license check already runs server-side with a signed, PC-locked session.
+  Why not the "AMD texture pack" trick other tools use: that removes retail Fortnite's optional HD texture pack through the Epic launcher. Retrac is a standalone build with no such pack to remove, so DXVK is the real way to get flat textures on AMD here.
