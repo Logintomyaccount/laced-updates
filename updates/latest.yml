@@ -1,11 +1,11 @@
 version: 1.4.3
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: 3dyVQySVd4Y+TmCDk1dW4JLDoy5KaJnZ2kTCt+VCpYAjJTvbl+vb1hOK0inC+vOo+NsfoV9zEEY02WmnpG2U1w==
-    size: 78499895
+    sha512: 7+Qb+IUh/EVcfZmKJz1uyKtIoHegEe2xkxs+5CMnID1R0whIQ+vgQXHnWJv012I6zfNDh0V+nyj6TcAcUoiPlw==
+    size: 78475121
 path: Laced-Optimizer-Setup.exe
-sha512: 3dyVQySVd4Y+TmCDk1dW4JLDoy5KaJnZ2kTCt+VCpYAjJTvbl+vb1hOK0inC+vOo+NsfoV9zEEY02WmnpG2U1w==
-releaseDate: '2026-12-04T08:54:19.624Z'
+sha512: 7+Qb+IUh/EVcfZmKJz1uyKtIoHegEe2xkxs+5CMnID1R0whIQ+vgQXHnWJv012I6zfNDh0V+nyj6TcAcUoiPlw==
+releaseDate: '2026-12-04T09:00:32.454Z'
 releaseNotes: |
   # Laced Optimizer 1.4.3
   
