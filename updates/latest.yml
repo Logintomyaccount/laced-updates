@@ -1,15 +1,15 @@
-version: 1.4.2
+version: 1.4.3
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: uxEK0lkTPe5CtPliK/nWsF/uYi/0y6msQKzzFdpWlt3SgDHnbhK1xir8VUuilY3BgNf5AL6yzU2oB68R73oCjQ==
-    size: 78477843
+    sha512: 3dyVQySVd4Y+TmCDk1dW4JLDoy5KaJnZ2kTCt+VCpYAjJTvbl+vb1hOK0inC+vOo+NsfoV9zEEY02WmnpG2U1w==
+    size: 78499895
 path: Laced-Optimizer-Setup.exe
-sha512: uxEK0lkTPe5CtPliK/nWsF/uYi/0y6msQKzzFdpWlt3SgDHnbhK1xir8VUuilY3BgNf5AL6yzU2oB68R73oCjQ==
-releaseDate: '2026-12-04T08:42:47.538Z'
+sha512: 3dyVQySVd4Y+TmCDk1dW4JLDoy5KaJnZ2kTCt+VCpYAjJTvbl+vb1hOK0inC+vOo+NsfoV9zEEY02WmnpG2U1w==
+releaseDate: '2026-12-04T08:54:19.624Z'
 releaseNotes: |
-  # Laced Optimizer 1.4.2
+  # Laced Optimizer 1.4.3
   
-  ## Flat textures + DirectX, sorted
-  - Potato mode on Project Retrac now locks the game to **DirectX 11** automatically. Flat textures only hook into DX11, so this makes them work every time.
-  - DX11 here routes through Vulkan, which lightens the CPU render thread the same way DX12 would — so you keep the FPS help and get the flat look.
-  - Clearer wording on the DirectX setting and the FPS breakdown so DX12 and flat textures don't get crossed up.
+  ## Flat textures removed from Project Retrac
+  - Project Retrac runs its own anticheat that blocks injected graphics DLLs (the same way it blocks ReShade). The flat-texture layer is exactly that kind of DLL, so Retrac refuses to launch while it's present.
+  - Laced no longer installs flat textures for Retrac. If an earlier version left the files behind, toggling Potato mode now clears them out so the game launches normally.
+  - Potato mode for Retrac is back to what's safe and always works: every in-game setting pushed to its floor.
