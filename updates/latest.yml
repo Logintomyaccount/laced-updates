@@ -1,18 +1,15 @@
-version: 1.4.1
+version: 1.4.2
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: uQCf4LcVdaF3KCzj706xrZQMjIy86GhXAt3sVdTk4ezSXvuMYSPE8eoD7VCCtqbfJiSiuV7cIiiEl8S6uxTHhg==
-    size: 78492186
+    sha512: uxEK0lkTPe5CtPliK/nWsF/uYi/0y6msQKzzFdpWlt3SgDHnbhK1xir8VUuilY3BgNf5AL6yzU2oB68R73oCjQ==
+    size: 78477843
 path: Laced-Optimizer-Setup.exe
-sha512: uQCf4LcVdaF3KCzj706xrZQMjIy86GhXAt3sVdTk4ezSXvuMYSPE8eoD7VCCtqbfJiSiuV7cIiiEl8S6uxTHhg==
-releaseDate: '2026-12-04T08:19:40.663Z'
+sha512: uxEK0lkTPe5CtPliK/nWsF/uYi/0y6msQKzzFdpWlt3SgDHnbhK1xir8VUuilY3BgNf5AL6yzU2oB68R73oCjQ==
+releaseDate: '2026-12-04T08:42:47.538Z'
 releaseNotes: |
-  # Laced Optimizer 1.4.1
+  # Laced Optimizer 1.4.2
   
-  ## Potato mode is now one button
-  - The Project Retrac tab is a single **Potato mode** switch. Flip it on and Laced drops every setting to its floor **and** flattens your textures in one move — on any graphics card, AMD included. Flip it off and everything goes back exactly as it was.
-  - Removed the separate flat-textures card and the blur-strength options. No soft/blurry choices to fiddle with — on means flat.
-  
-  ## Under the hood
-  - Flat textures ride on the master switch at max flatness. Fully reversible; your original game files are backed up and restored on undo.
-  - Flat textures only ever touch Project Retrac (no anticheat). Never applied to real Fortnite, Valorant, or anything with anticheat.
+  ## Flat textures + DirectX, sorted
+  - Potato mode on Project Retrac now locks the game to **DirectX 11** automatically. Flat textures only hook into DX11, so this makes them work every time.
+  - DX11 here routes through Vulkan, which lightens the CPU render thread the same way DX12 would — so you keep the FPS help and get the flat look.
+  - Clearer wording on the DirectX setting and the FPS breakdown so DX12 and flat textures don't get crossed up.
