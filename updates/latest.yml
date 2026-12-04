@@ -1,22 +1,18 @@
-version: 1.4.0
+version: 1.4.1
 files:
   - url: Laced-Optimizer-Setup.exe
-    sha512: /tu5WxLi4v4PZLPC/9IoR7wvnxiJ9Jue3av2Tf3187EiX/9ATxvviX/z8nyCU0d6zSnbQlTzzuNr/rIth5DH1A==
-    size: 78490624
+    sha512: uQCf4LcVdaF3KCzj706xrZQMjIy86GhXAt3sVdTk4ezSXvuMYSPE8eoD7VCCtqbfJiSiuV7cIiiEl8S6uxTHhg==
+    size: 78492186
 path: Laced-Optimizer-Setup.exe
-sha512: /tu5WxLi4v4PZLPC/9IoR7wvnxiJ9Jue3av2Tf3187EiX/9ATxvviX/z8nyCU0d6zSnbQlTzzuNr/rIth5DH1A==
-releaseDate: '2026-12-04T07:55:12.745Z'
+sha512: uQCf4LcVdaF3KCzj706xrZQMjIy86GhXAt3sVdTk4ezSXvuMYSPE8eoD7VCCtqbfJiSiuV7cIiiEl8S6uxTHhg==
+releaseDate: '2026-12-04T08:19:40.663Z'
 releaseNotes: |
-  Laced 1.4: flat textures on AMD, and a cleaner Potato graphics tab.
+  # Laced Optimizer 1.4.1
   
-  Flat textures on any graphics card (Project Retrac)
-  - The big one. Retrac can now run through DXVK, a translation layer that flattens textures on AMD and Intel cards, not just NVIDIA. It can also lighten the CPU load that limits your FPS on Retrac.
-  - Turn it on in Potato graphics > Project Retrac > Flat textures, pick a blur strength, launch Retrac. Fully reversible; if Retrac won't start, flip it off.
-  - Experimental, and only for games without anticheat. Never use it on real Fortnite or Valorant.
+  ## Potato mode is now one button
+  - The Project Retrac tab is a single **Potato mode** switch. Flip it on and Laced drops every setting to its floor **and** flattens your textures in one move — on any graphics card, AMD included. Flip it off and everything goes back exactly as it was.
+  - Removed the separate flat-textures card and the blur-strength options. No soft/blurry choices to fiddle with — on means flat.
   
-  Redesigned Potato graphics tab
-  - Game tabs across the top like the main menu: click a game, flip one "Potato mode" switch, done.
-  - A "Fine-tune" panel underneath for setting each option yourself.
-  - Cleaner, more professional look throughout.
-  
-  Why not the "AMD texture pack" trick other tools use: that removes retail Fortnite's optional HD texture pack through the Epic launcher. Retrac is a standalone build with no such pack to remove, so DXVK is the real way to get flat textures on AMD here.
+  ## Under the hood
+  - Flat textures ride on the master switch at max flatness. Fully reversible; your original game files are backed up and restored on undo.
+  - Flat textures only ever touch Project Retrac (no anticheat). Never applied to real Fortnite, Valorant, or anything with anticheat.
